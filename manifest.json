@@ -1,9 +1,11 @@
 {
   "slug": "syncshare-test",
   "name": "SyncShare",
+  "name_en": "SyncShare",
   "category": "Sonstiges",
   "menu": {
     "label": "SyncShare",
+    "label_en": "SyncShare",
     "icon": "info"
   },
   "roles": [
